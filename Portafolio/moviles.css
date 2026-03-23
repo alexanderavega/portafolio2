@@ -1,0 +1,86 @@
+@media (max-width: 768px) {
+    .menu {
+        display: none;
+        flex-direction: column;
+        width: 100%;
+        background-color: #1f1f1f;
+        position: absolute;
+        top: 60px;
+        left: 0;
+        right: 0;
+        z-index: 1000;
+    }
+
+    .menu.mostrar {
+        display: flex;
+    }
+
+    .menu li {
+        width: 100%;
+    }
+
+    .menu li a {
+        display: block;
+        padding: 15px;
+        color: #fff;
+        text-align: center;
+        text-decoration: none;
+    }
+
+    .menu-btn {
+        display: flex;
+        flex-direction: column;
+        cursor: pointer;
+        transition: transform 0.3s ease;
+    }
+
+    .menu-btn span {
+        height: 2px;
+        width: 25px;
+        background: #fff;
+        margin: 4px 0;
+        transition: transform 0.3s ease, opacity 0.3s ease;
+    }
+
+    .menu-btn.open span:nth-child(1) {
+        transform: rotate(-45deg) translate(-5px, 6px);
+    }
+
+    .menu-btn.open span:nth-child(2) {
+        opacity: 0;
+    }
+
+    .menu-btn.open span:nth-child(3) {
+        transform: rotate(45deg) translate(-5px, -6px);
+    }
+
+    nav {
+        padding: 0 20px;
+    }
+
+    .hero {
+        height: auto;
+        padding: 40px 20px;
+    }
+
+    .hero h1 {
+        font-size: 36px;
+    }
+
+    .hero p {
+        font-size: 18px;
+    }
+
+    .container {
+        padding: 0 10px;
+    }
+
+    .contenido-sobre-mi {
+        flex-direction: column;
+    }
+
+    .foto-sobre-mi {
+        width: 150px;
+        height: 150px;
+    }
+}

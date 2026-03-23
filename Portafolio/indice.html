@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Portafolio de Alexander A. Vega</title>
+    <link rel="stylesheet" href="estilos.css"/>
+    <link rel="stylesheet" href="moviles.css"/>
+  </head>
+  <body>
+    <header>
+      <nav>
+        <div class="logo">Alexander A.Vega</div>
+        <div class="menu-btn" id="menu-btn">
+          <span></span>
+          <span></span>
+          <span></span>
+        </div>
+        <ul class="menu" id="menu">
+          <li><a href="#sobre-mi">Sobre mí</a></li>
+          <li><a href="#proyectos">Proyectos</a></li>
+          <li><a href="#habilidades">Habilidades</a></li>
+          <li><a href="#contacto">Contacto</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <section class="hero"> <div class="hero-content">
+      <h1>Bienvenido a mi portafolio</h1>
+      <p>
+        Soy Alexander A. Vega, un desarrollador y programador web apasionado por
+        crear experiencias digitales.
+      </p>
+    </section>
+
+    <section id="sobre-mi">
+      <div class="container">
+        <h2>Sobre mí</h2>
+        <div class="contenido-sobre-mi">
+          <img
+            src="Yo.jpg"
+            alt="Foto de Alexander A. Vega"
+            class="foto-sobre-mi"
+          />
+          <div class="texto-sobre-mi">
+            <p>
+              Hola, soy Alexander A. Vega, programador y diseñador de páginas
+              web. Tengo experiencia en el desarrollo de sitios web. Me
+              especializo en crear experiencias digitales únicas y funcionales.
+              Mi pasión por la tecnología y el diseño me impulsa a estar siempre
+              al tanto de las últimas tendencias y herramientas en el mundo del
+              desarrollo web.
+            </p>
+            <div class="social-icons">
+              <a href="https://github.com/alexanderavega" target="_blank">
+                <i class="fab fa-github"></i>
+              </a>
+              <a
+                href="https://www.linkedin.com/in/alessander-vega-a27b8b338/"
+                target="_blank"
+              >
+                <i class="fab fa-linkedin"></i>
+              </a>
+              <a href="CV.pdf" target="_blank">
+                <i class="fas fa-file-pdf"></i>
+              </a>
+              <!-- Icono del CV en PDF -->
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="proyectos">
+      <div class="container">
+        <h2>Proyectos</h2>
+        <div class="grid-proyectos">
+          <div class="proyecto">
+            <h3>Proyecto 1</h3>
+            <p>Descripción del proyecto 1.</p>
+          </div>
+          <div class="proyecto">
+            <h3>Proyecto 2</h3>
+            <p>Descripción del proyecto 2.</p>
+          </div>
+          <!-- Añadir más proyectos según sea necesario -->
+        </div>
+      </div>
+    </section>
+
+    <section id="habilidades">
+      <div class="container">
+        <h2>Habilidades</h2>
+        <div class="habilidad">
+          <h3>HTML5</h3>
+          <p>Desarrollo de estructuras web semánticas y accesibles.</p>
+        </div>
+        <div class="habilidad">
+          <h3>CSS3</h3>
+          <p>Diseño responsivo y creación de interfaces atractivas.</p>
+        </div>
+        <div class="habilidad">
+          <h3>JavaScript</h3>
+          <p>Desarrollo de funcionalidades interactivas y dinámicas.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="contacto">
+      <div class="container">
+        <h2>Contacto</h2>
+        <form action="enviar.php" method="post" id="form-contacto">
+          <div class="campo-formulario">
+            <label for="nombre"><i class="fas fa-user"></i> Nombre:</label>
+            <input type="text" id="nombre" name="nombre" required />
+          </div>
+          <div class="campo-formulario">
+            <label for="email"><i class="fas fa-envelope"></i> Email:</label>
+            <input type="email" id="email" name="email" required />
+          </div>
+          <div class="campo-formulario">
+            <label for="mensaje"
+              ><i class="fas fa-comment-dots"></i> Mensaje:</label
+            >
+            <textarea id="mensaje" name="mensaje" required></textarea>
+          </div>
+          <button type="submit">Enviar</button>
+        </form>
+      </div>
+    </section>
+
+    <footer>
+      <div class="footer">
+        <div class="footer-content">
+          <p>&copy; 2024 Alexander A. Vega. Todos los derechos reservados.</p>
+        </div>
+      </div>
+    </footer>
+
+    <script src="scripts.js"></script>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css"
+    />
+  </body>
+</html>
